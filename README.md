@@ -7,3 +7,9 @@ The goal of this project is to develop a Bike Rental System as a terminal-based 
  - Work with basic data types and structures such as lists, dictionaries.
  - Apply core Python concepts such as loops, conditionals, functions, and file handling.
  - Develop a user-friendly terminal interface for managing customers, bikes, and rentals.
+
+## Contributors:
+- @Juthika-beep
+- @mireiacasamo-redi
+- @Shravani3895
+- @sushisen1111
